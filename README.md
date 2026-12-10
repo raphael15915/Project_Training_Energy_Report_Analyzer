@@ -1,0 +1,2 @@
+# Project_Training_Energy_Report_Analyzer
+Analyzing of reports about energy prospectives
